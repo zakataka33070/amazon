@@ -1,0 +1,2 @@
+# amazon
+my new domain
